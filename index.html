@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Juego del Ahorcado Manual Gestion Comunitaria</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div id="pantalla-inicio">
+  <h1>POLICÍA NACIONAL DE COLOMBIA</h1>
+  <h2>ESCUELA DE POLICÍA PROVINCIA DE SUMAPAZ</h2>
+  <h3>“INTENDENTE MARITZA BONILLA”</h3>
+  <h4>Juego del Ahorcado – Comprensión Social del Territorio</h4>
+  <p><em>Basado en la Resolución 01138 de 2025 – Manual de Gestión Comunitaria</em></p>
+
+    <div style="display: flex; justify-content: center; gap: 20px; margin: 20px 0;">
+  <img src="policia.jpg" alt="Escudo Policía Nacional" width="140" style="border-radius: 10px;">
+  <img src="essum.jpg" alt="Escudo Escuela Sumapaz" width="140" style="border-radius: 10px;">
+</div>
+
+    <p>Ingresa tu nombre para comenzar:</p>
+    <input type="text" id="nombreJugador" placeholder="Tu nombre">
+    <br><br>
+    <button onclick="iniciarJuego()">Iniciar juego</button>
+    <br><br>
+    <img src="cipas5-circular-cursiva.png" alt="Creado por Luchoberm" width="180">
+  </div>
+
+  <!-- Área del juego -->
+  <div id="juego" style="display: none;">
+    <div id="nombreVisible" style="margin-bottom: 10px;"></div>
+    <div id="pista"></div>
+    <div id="palabra"></div>
+    <div id="teclado"></div>
+    <div id="intentos"></div>
+    <div id="resultado"></div>
+
+    <!-- Figura del ahorcado (ahora dentro del área de juego) -->
+    <div id="figuraAhorcado" class="ahorcado">
+      <img id="imagenAhorcado" src="ahorcado0.png" alt="Ahorcado" width="150">
+    </div>
+
+    <button id="btnSiguiente" onclick="siguientePalabra()">Siguiente palabra</button>
+  </div>
+
+  <script src="ahorcado.js"></script>
+</body>
+</html>
